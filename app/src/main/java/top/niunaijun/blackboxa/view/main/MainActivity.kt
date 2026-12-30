@@ -254,14 +254,7 @@ class MainActivity : LoadingActivity() {
         }
     }
 
-    private fun initToolbarSubTitle()
-            viewBinding.btnGoogleBanner.startAnimation(
-                android.view.animation.AnimationUtils.loadAnimation(this, R.anim.fade_up)
-            )
-            viewBinding.btnGoogleBanner.setOnClickListener {
-                GoogleAccountActivity.start(this, currentUser)
-                overridePendingTransition(R.anim.slide_in_right, R.anim.slide_out_left)
-            } {
+    private fun initToolbarSubTitle() {
         try {
             updateUserRemark(0)
             
