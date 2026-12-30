@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#7C3AED</color>
+    <color name="primary_dark">#140D24</color>
+    <color name="primary_light">#A020FF</color>
+    <color name="accent">#C084FC</color>
+    <color name="primary_text">#F8F5FF</color>
+    <color name="secondary_text">#B8A7D9</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_deep">#0B0714</color>
+    <color name="bg_surface">#140D24</color>
+    <color name="bg_card">#1B1230</color>
+    <color name="purple_soft_fill">#2A1447</color>
+    <color name="purple_neon">#A020FF</color>
+    <color name="purple_royal">#7C3AED</color>
+    <color name="purple_bright">#C084FC</color>
+    <color name="status_ok">#34D399</color>
+    <color name="status_warn">#FBBF24</color>
+</resources>
